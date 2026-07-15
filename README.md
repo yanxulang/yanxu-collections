@@ -2,6 +2,14 @@
 
 言容（`yanxu-collections`）为言序补充工程常用容器与集合算法。实现全部使用言序，不申请文件、网络、环境、进程或原生扩展权限。
 
+## 安装
+
+使用言包添加到当前项目：
+
+```sh
+yanbao add 言容 --git https://github.com/yanxulang/yanxu-collections.git --version '^0.1'
+```
+
 主要能力：
 
 - 栈、游标队列、双端队列与保持插入顺序的集合；
