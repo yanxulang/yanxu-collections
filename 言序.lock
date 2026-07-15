@@ -1,0 +1,9 @@
+lock_version = 2
+manifest_checksum = "bd770c4737ca33d3775b57f8c6294cd1ea4042ada99c007e694a5cb4c5972c4a"
+target = "x86_64-pc-windows-msvc"
+generator = "1.1.6"
+package = []
+
+[root_dependencies]
+
+[root_dev_dependencies]
