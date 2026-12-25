@@ -9,8 +9,8 @@
 ```sh
 yanbao add 言容 \
   --git https://github.com/yanxulang/yanxu-collections.git \
-  --rev v1.0.0 \
-  --version '^1.0'
+  --rev v1.1.0 \
+  --version '^1.1'
 ```
 
 提交生成的 `言序.lock`，以固定来源修订与内容校验。
